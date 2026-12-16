@@ -1,97 +1,479 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Para você ❤️</title>
-
+<meta name="theme-color" content="#17121a">
+<title>Para Sophi ♡</title>
 <style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  background: #15131a;
-  color: #fff;
-  font-family: Georgia, serif;
-  text-align: center;
-  padding: 30px 20px;
-}
-
-.container {
-  max-width: 500px;
-  margin: 70px auto;
-}
-
-h1 {
-  color: #e8a6bd;
-  font-size: 32px;
-}
-
-p {
-  color: #d4cbd0;
-  line-height: 1.8;
-  font-size: 17px;
-}
-
-button {
-  background: #c77b9b;
-  color: white;
-  border: none;
-  padding: 15px 25px;
-  border-radius: 25px;
-  font-size: 16px;
-  margin-top: 25px;
-}
-
-#mensagem {
-  display: none;
-  margin-top: 30px;
-  padding: 20px;
-  border: 1px solid #c77b9b;
-  border-radius: 15px;
-}
+:root{--bg:#17121a;--panel:#211a25;--paper:#f4edf0;--ink:#342631;--muted:#c7b9c8;--accent:#d99ab5;--accent2:#f0c8d8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at top,#382536 0,#17121a 55%);color:#fff;font-family:Georgia,'Times New Roman',serif;min-height:100vh}
+button{font:inherit}
+.cover{min-height:88vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 22px}
+.eyebrow{font:12px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--accent2)}
+h1{font-size:clamp(42px,12vw,76px);font-weight:normal;line-height:1.05;margin:22px 0 12px}
+.cover p{color:var(--muted);font-size:18px;line-height:1.7;max-width:460px}
+.heart{font-size:28px;color:var(--accent);margin:20px 0}
+.start{border:1px solid var(--accent);background:var(--accent);color:#241923;border-radius:30px;padding:14px 25px;font: bold 14px Arial,sans-serif;letter-spacing:1px;text-decoration:none;margin-top:20px}
+main{max-width:820px;margin:auto;padding:18px 16px 70px}
+.intro{text-align:center;color:var(--muted);line-height:1.7;margin:10px auto 30px;max-width:540px}
+.contents{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-bottom:38px}
+.contents a{display:block;text-decoration:none;color:#f7eaf0;background:#261e2a;border:1px solid #493447;border-radius:12px;padding:14px 15px;transition:.2s}
+.contents a:active,.contents a:hover{background:#3a2938;border-color:var(--accent)}
+.contents small{display:block;color:var(--accent2);font:11px Arial,sans-serif;letter-spacing:1px;margin-bottom:5px}
+.letter{background:var(--paper);color:var(--ink);border-radius:16px;padding:clamp(24px,6vw,48px);margin:26px 0;box-shadow:0 16px 45px #0004;scroll-margin-top:16px}
+.letter-number{font:11px Arial,sans-serif;letter-spacing:3px;color:#a36c86}
+.letter h2{font-size:clamp(25px,6vw,36px);font-weight:normal;line-height:1.2;margin:12px 0 25px}
+.letter-body{white-space:pre-wrap;font-size:17px;line-height:1.85}
+.letter-footer{border-top:1px solid #dfcbd5;margin-top:28px;padding-top:18px;text-align:right;color:#98627c;font-style:italic}
+.back{display:block;text-align:center;color:var(--accent2);text-decoration:none;margin:28px auto}
+.end{text-align:center;padding:45px 20px 65px;color:var(--muted);line-height:1.8}
+.end strong{display:block;color:#fff;font-size:27px;font-weight:normal;margin:10px}
+@media(max-width:480px){.letter-body{font-size:16px}.contents{grid-template-columns:1fr}.cover{min-height:82vh}}
 </style>
 </head>
-
 <body>
-<div class="container">
+<header class="cover" id="inicio">
+  <div class="eyebrow">um pequeno livro feito com carinho</div>
+  <div class="heart">♡</div>
+  <h1>Para Sophi</h1>
+  <p>Dezoito cartas, algumas palavras e sentimentos que eu queria deixar escritos para você.</p>
+  <a class="start" href="#cartas">ABRIR MEU LIVRO</a>
+  <div class="heart">✦</div>
+</header>
+<main id="cartas">
+  <p class="intro">Escolha uma carta e leia no seu tempo. Cada uma foi escrita para lembrar você de como é especial.</p>
+  <nav class="contents" aria-label="Índice das cartas">
+<a href="#carta-01"><small>CARTA 01</small>Se eu pudesse escolher alguém...</a>
+<a href="#carta-02"><small>CARTA 02</small>Posso ser seu lugar favorito?</a>
+<a href="#carta-03"><small>CARTA 03</small>Entre todas as possibilidades</a>
+<a href="#carta-04"><small>CARTA 04</small>Um capítulo chamado nós</a>
+<a href="#carta-05"><small>CARTA 05</small>Em todas as versões</a>
+<a href="#carta-06"><small>CARTA 06</small>Uma pergunta um pouco diferente</a>
+<a href="#carta-07"><small>CARTA 07</small>Não prometo perfeição</a>
+<a href="#carta-08"><small>CARTA 08</small>Se o tempo me perguntasse</a>
+<a href="#carta-09"><small>CARTA 09</small>Ainda posso te conquistar?</a>
+<a href="#carta-10"><small>CARTA 10</small>Se eu pudesse começar tudo novamente</a>
+<a href="#carta-11"><small>CARTA 11</small>O seu sorriso</a>
+<a href="#carta-12"><small>CARTA 12</small>A gentileza que existe em você</a>
+<a href="#carta-13"><small>CARTA 13</small>Você é bonita de tantas maneiras</a>
+<a href="#carta-14"><small>CARTA 14</small>Se eu pudesse guardar uma coisa</a>
+<a href="#carta-15"><small>CARTA 15</small>Sua existência não precisa de explicação</a>
+<a href="#carta-16"><small>CARTA 16</small>Uma beleza que não termina no espelho</a>
+<a href="#carta-17"><small>CARTA 17</small>Eu reparo em você</a>
+<a href="#carta-18"><small>CARTA 18</small>Espero que você saiba o quanto é especial</a>
+  </nav>
 
-<h1>Para você ❤️</h1>
+      <article class="letter" id="carta-01">
+        <div class="letter-number">CARTA 01</div>
+        <h2>Se eu pudesse escolher alguém...</h2>
+        <div class="letter-body">Sophi,
 
-<p>
-Existem pessoas que tornam os dias mais especiais
-simplesmente por existirem.
-</p>
+Eu não sei exatamente em que momento comecei a olhar para você de uma maneira diferente. Talvez tenha sido aos poucos, nas nossas conversas, nos pequenos detalhes ou simplesmente na forma como sua presença começou a se tornar importante para mim.
 
-<p>
-E você é uma dessas pessoas.
-</p>
+Mas existe algo que sei: entre tantas pessoas que eu poderia conhecer, foi você quem despertou em mim a vontade de descobrir mais. Mais sobre seus pensamentos, seus sonhos, suas manias, suas histórias e até aquelas pequenas coisas que talvez você considere insignificantes.
 
-<button onclick="abrirCarta()">
-Abrir minha carta
-</button>
+Eu gostaria de conhecer cada versão sua. Nos dias em que você estiver feliz, nos dias em que não souber explicar o que sente e até nos dias em que simplesmente não quiser conversar muito.
 
-<div id="mensagem">
-<h2>Uma pequena declaração</h2>
-<p>
-Eu queria que você soubesse o quanto
-sua existência é especial.
-Seu sorriso, sua gentileza e seu jeito
-fazem você ser alguém inesquecível.
-</p>
-<p>Com carinho. ❤️</p>
-</div>
+Não quero prometer que serei perfeito, porque sei que não sou. Mas posso prometer sinceridade, respeito, cuidado e a vontade de fazer dar certo. Quero que você tenha liberdade para ser quem é, sem precisar esconder suas partes mais difíceis.
 
-</div>
+Talvez eu não seja a pessoa mais habilidosa para demonstrar tudo aquilo que sinto, mas, se existe algo que eu gostaria de deixar claro, é que minha intenção com você é verdadeira.
 
-<script>
-function abrirCarta() {
-  document.getElementById("mensagem").style.display = "block";
-}
-</script>
+E se eu pudesse escolher alguém para dividir momentos, criar lembranças, rir de coisas bobas e construir uma história que fosse nossa, minha escolha seria você.
 
+Então, Sophi, eu tenho uma pergunta que gostaria muito de fazer:
+
+Você aceitaria namorar comigo?
+
+Com carinho,
+Guilherme.</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-02">
+        <div class="letter-number">CARTA 02</div>
+        <h2>Posso ser seu lugar favorito?</h2>
+        <div class="letter-body">Sophi,
+
+Já imaginou ter alguém com quem você possa compartilhar até os acontecimentos mais insignificantes do seu dia? Alguém para contar uma novidade, reclamar de alguma coisa, falar sobre seus sonhos ou simplesmente conversar sem ter um assunto específico?
+
+Eu gostaria de ser essa pessoa para você.
+
+Quero conhecer seus dias bons e ruins, ouvir suas histórias repetidas e descobrir aquelas coisas que fazem seus olhos brilharem. Quero que você tenha alguém com quem possa dividir o peso dos dias e também a felicidade das pequenas conquistas.
+
+Não quero ser apenas alguém que aparece nos seus momentos felizes. Quero ser alguém que você saiba que pode encontrar quando precisar.
+
+Então, Sophi, posso tentar ser esse alguém?
+
+Você aceita namorar comigo?</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-03">
+        <div class="letter-number">CARTA 03</div>
+        <h2>Entre todas as possibilidades</h2>
+        <div class="letter-body">Sophi,
+
+O mundo é enorme. Existem milhares de pessoas, histórias que nunca conheceremos e caminhos que provavelmente nunca cruzaremos.
+
+Mesmo assim, entre tantas possibilidades, eu gostaria que nossos caminhos continuassem se encontrando.
+
+Não sei quantas pessoas ainda conheceremos durante nossas vidas, quantas amizades faremos ou quantas histórias teremos para contar. Mas sei que gostaria de reservar um espaço especial para você em tudo isso.
+
+Não porque acredito que tudo será perfeito, mas porque acho que algumas pessoas merecem a oportunidade de serem escolhidas.
+
+E hoje, se dependesse de mim, seria você.
+
+Você aceitaria ser minha namorada?</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-04">
+        <div class="letter-number">CARTA 04</div>
+        <h2>Um capítulo chamado nós</h2>
+        <div class="letter-body">Sophi,
+
+Se nossa história fosse um livro, eu não gostaria de começar pelo final.
+
+Gostaria de acompanhar cada capítulo, conhecer cada detalhe e descobrir aos poucos o que existe nas próximas páginas.
+
+Talvez existam capítulos engraçados, outros confusos, alguns inesperados e muitos que ainda nem conseguimos imaginar.
+
+Não tenho como saber exatamente o que está escrito no futuro, mas gostaria de participar da escrita dessa história.
+
+Quero que existam lembranças que, anos depois, façam a gente sorrir quando forem recordadas.
+
+E, se você também quiser, podemos começar esse capítulo juntos.
+
+Sophi, aceita escrever essa história comigo? Aceita namorar comigo?</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-05">
+        <div class="letter-number">CARTA 05</div>
+        <h2>Em todas as versões</h2>
+        <div class="letter-body">Sophi,
+
+Se eu pudesse conhecer todas as suas versões, gostaria de conhecer cada uma delas.
+
+A Sophi que ri até perder o fôlego, a que fica pensativa, a que fala sobre coisas que ama, a que tem seus próprios sonhos e até aquela que nem sempre sabe o que está sentindo.
+
+Não quero gostar apenas das partes fáceis de conhecer. Quero ter paciência para descobrir quem você realmente é.
+
+E gostaria que você também pudesse conhecer minhas versões, inclusive aquelas que ainda estou aprendendo a compreender.
+
+Não sei como seríamos em todos os momentos, mas sei que gostaria de descobrir.
+
+Você aceitaria ser minha namorada e me permitir conhecer todas essas versões suas?</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-06">
+        <div class="letter-number">CARTA 06</div>
+        <h2>Uma pergunta um pouco diferente</h2>
+        <div class="letter-body">Sophi,
+
+Tenho uma pergunta.
+
+Se eu te chamasse para dividir comigo alguns domingos, algumas madrugadas conversando, algumas risadas sem motivo e incontáveis histórias, você aceitaria?
+
+E se eu dissesse que gostaria de ser uma das pessoas para quem você conta suas novidades primeiro?
+
+E se eu dissesse que quero conhecer seus sonhos, acompanhar suas conquistas e estar presente em muitos dos seus momentos especiais?
+
+Talvez você já tenha percebido onde quero chegar.
+
+Mas prefiro perguntar diretamente.
+
+Sophi, você quer namorar comigo?</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-07">
+        <div class="letter-number">CARTA 07</div>
+        <h2>Não prometo perfeição</h2>
+        <div class="letter-body">Sophi,
+
+Não quero te oferecer uma história perfeita, porque pessoas não são perfeitas e relacionamentos também não são.
+
+Quero te oferecer algo mais verdadeiro.
+
+Quero oferecer respeito quando pensarmos diferente, diálogo quando alguma coisa incomodar, paciência quando os dias forem difíceis e sinceridade mesmo quando for mais fácil ficar em silêncio.
+
+Quero que possamos crescer individualmente e juntos, sem deixar de ser quem somos.
+
+Não quero que você precise mudar sua essência para caber na minha vida.
+
+Gostaria que construíssemos algo em que os dois possam se sentir livres, queridos e respeitados.
+
+Então, com tudo isso em mente, tenho uma pergunta:
+
+Você aceitaria construir um relacionamento comigo?</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-08">
+        <div class="letter-number">CARTA 08</div>
+        <h2>Se o tempo me perguntasse</h2>
+        <div class="letter-body">Sophi,
+
+Se alguém me perguntasse o que eu gostaria de encontrar em uma pessoa, talvez eu não soubesse responder imediatamente.
+
+Mas, se me perguntassem quem eu gostaria de conhecer mais profundamente, provavelmente seu nome apareceria nos meus pensamentos.
+
+Gosto da ideia de descobrir coisas novas sobre você mesmo depois de muito tempo. De perceber detalhes que antes passaram despercebidos e de continuar encontrando motivos para admirar sua existência.
+
+Não quero conhecer apenas a pessoa que você é hoje. Quero ter a oportunidade de acompanhar as mudanças, os aprendizados e as conquistas que ainda virão.
+
+O tempo vai passar de qualquer maneira.
+
+Mas eu gostaria de viver uma parte dele ao seu lado.
+
+Você aceita namorar comigo, Sophi?</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-09">
+        <div class="letter-number">CARTA 09</div>
+        <h2>Ainda posso te conquistar?</h2>
+        <div class="letter-body">Sophi,
+
+Imagine que não nos conhecemos ainda.
+
+Imagine que estamos diante um do outro pela primeira vez e que eu tenho a oportunidade de começar uma conversa com você.
+
+Eu provavelmente tentaria descobrir do que você gosta, quais músicas escuta, o que faz você rir e quais assuntos poderiam te fazer passar horas conversando.
+
+Talvez ficasse nervoso em alguns momentos. Talvez não encontrasse as palavras certas.
+
+Mas tentaria novamente.
+
+Porque gostaria de conquistar sua confiança, conhecer seus pensamentos e mostrar, através das minhas atitudes, que você pode contar comigo.
+
+E mesmo que eu já conheça algumas partes de você, ainda existem tantas coisas que gostaria de descobrir.
+
+Então me permita tentar uma vez mais:
+
+Você aceitaria namorar comigo?</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-10">
+        <div class="letter-number">CARTA 10</div>
+        <h2>Se eu pudesse começar tudo novamente</h2>
+        <div class="letter-body">Sophi,
+
+Se existisse a possibilidade de voltar ao começo e viver tudo novamente, gostaria de ter a oportunidade de encontrar você mais uma vez.
+
+Conhecer seu jeito, descobrir suas manias, ouvir suas histórias e perceber novamente todos aqueles pequenos detalhes que fazem você ser quem é.
+
+Talvez eu sentisse as mesmas coisas. Talvez ficasse nervoso nas mesmas situações. Talvez sorrisse pelos mesmos motivos.
+
+Mas existe uma coisa que eu gostaria de repetir sem pensar duas vezes: escolher você.
+
+Não porque sei tudo sobre o futuro, mas porque gosto do que estamos construindo no presente.
+
+E, se pudesse voltar àquele primeiro momento, faria a mesma pergunta.
+
+Sophi, você aceitaria namorar comigo mais uma vez?
+
+E se sua resposta fosse sim, eu começaria essa história novamente, com a mesma vontade de fazer dar certo.
+
+Com carinho,
+Guilherme.</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-11">
+        <div class="letter-number">CARTA 11</div>
+        <h2>O seu sorriso</h2>
+        <div class="letter-body">Sophi,
+
+Existe algo no seu sorriso que eu gostaria de conseguir explicar melhor.
+
+Não sei se você percebe o efeito que ele pode causar, mas existe uma beleza muito particular na maneira como você sorri. É um daqueles detalhes que parecem pequenos para quem faz, mas que podem significar muito para quem observa.
+
+Gosto de imaginar quantas vezes você sorriu sem perceber que alguém estava admirando aquele momento.
+
+Gosto da ideia de que existem motivos capazes de fazer você sorrir e espero que a vida continue te dando muitos deles.
+
+Se algum dia você esquecer o quanto seu sorriso é bonito, gostaria que lembrasse desta carta.
+
+Porque, sinceramente, eu poderia passar muito tempo falando sobre ele e ainda sentir que não consegui explicar completamente.
+
+Nunca perca essa maneira tão sua de sorrir.</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-12">
+        <div class="letter-number">CARTA 12</div>
+        <h2>A gentileza que existe em você</h2>
+        <div class="letter-body">Sophi,
+
+Uma das coisas que mais admiro em você é sua gentileza.
+
+Talvez você nem perceba quantas coisas boas existem nas suas pequenas atitudes. Às vezes, uma palavra, uma preocupação ou um simples gesto de carinho dizem muito mais sobre alguém do que grandes demonstrações.
+
+Eu gosto de perceber esse seu lado.
+
+Gosto de saber que existe em você uma capacidade de demonstrar cuidado, de se importar e de fazer outras pessoas se sentirem acolhidas.
+
+E espero que você nunca pense que ser gentil é uma fraqueza. Na verdade, considero uma das qualidades mais bonitas que alguém pode carregar.
+
+O mundo já tem pessoas demais que não sabem tratar os outros com cuidado.
+
+Continue sendo essa pessoa de coração gentil, mas nunca se esqueça de reservar parte dessa gentileza para si mesma.
+
+Você também merece receber todo o carinho que oferece.</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-13">
+        <div class="letter-number">CARTA 13</div>
+        <h2>Você é bonita de tantas maneiras</h2>
+        <div class="letter-body">Sophi,
+
+Eu poderia começar falando sobre seus olhos, seu cabelo, seu rosto ou qualquer outro detalhe da sua aparência.
+
+Mas acho que seria injusto tentar resumir sua beleza em apenas algumas características.
+
+Você é bonita nos detalhes.
+
+Na maneira como sorri, nas expressões que faz, no jeito como fala e até nas pequenas manias que provavelmente nem percebe.
+
+Existe algo muito particular na sua aparência. Não é apenas uma questão de beleza, mas de reconhecer você entre tantas pessoas e pensar que existe algo nela que chama minha atenção.
+
+E eu gostaria que você pudesse se enxergar por alguns instantes sem procurar defeitos ou comparar sua aparência com a de outras pessoas.
+
+Gostaria que percebesse que não precisa se parecer com ninguém para ser bonita.
+
+Você tem sua própria beleza, Sophi. E eu gosto dela.</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-14">
+        <div class="letter-number">CARTA 14</div>
+        <h2>Se eu pudesse guardar uma coisa</h2>
+        <div class="letter-body">Sophi,
+
+Se eu pudesse guardar alguns momentos em pequenos frascos, provavelmente escolheria aqueles em que você está sorrindo.
+
+Não necessariamente porque são momentos extraordinários, mas porque gosto de observar você feliz.
+
+Acho curioso como algumas pessoas conseguem tornar momentos comuns especiais simplesmente por estarem presentes.
+
+E você tem essa capacidade de tornar algumas situações mais bonitas para mim.
+
+Talvez um dia a gente esqueça o assunto de determinada conversa, o que estava fazendo ou até o motivo de determinada risada.
+
+Mas espero que nunca esqueçamos como foi bom viver esses pequenos momentos.
+
+Se pudesse guardar uma coisa, seria a lembrança de você sendo simplesmente você.</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-15">
+        <div class="letter-number">CARTA 15</div>
+        <h2>Sua existência não precisa de explicação</h2>
+        <div class="letter-body">Sophi,
+
+Você não precisa fazer alguma coisa extraordinária para merecer ser admirada.
+
+Não precisa conquistar o mundo, impressionar alguém ou estar sempre sorrindo.
+
+Sua existência já é importante.
+
+Gosto de conhecer seus pensamentos, ouvir suas histórias e descobrir as coisas que fazem parte do seu universo.
+
+Gosto de saber que existe uma pessoa cheia de opiniões, sentimentos, sonhos e particularidades por trás desse nome que tanto gosto de escrever.
+
+E espero que nunca sinta que precisa ser outra pessoa para merecer carinho.
+
+Não quero uma versão inventada de você.
+
+Quero conhecer, respeitar e admirar a pessoa que você realmente é.</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-16">
+        <div class="letter-number">CARTA 16</div>
+        <h2>Uma beleza que não termina no espelho</h2>
+        <div class="letter-body">Sophi,
+
+Existe uma diferença entre ser bonita e possuir coisas que tornam alguém ainda mais admirável.
+
+E você reúne as duas.
+
+Sua aparência chama minha atenção, mas sua personalidade faz com que eu queira continuar descobrindo quem você é.
+
+Gosto das suas expressões, do seu jeito, da maneira como conversa e das pequenas particularidades que tornam você diferente de qualquer outra pessoa.
+
+A beleza pode ser percebida em uma fotografia, mas conhecer alguém vai muito além disso.
+
+E quanto mais descubro sobre você, mais percebo que existem muitos motivos para admirar sua existência.
+
+Você não é apenas alguém bonita que conheci.
+
+É alguém que tenho prazer em conhecer cada vez mais.</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-17">
+        <div class="letter-number">CARTA 17</div>
+        <h2>Eu reparo em você</h2>
+        <div class="letter-body">Sophi,
+
+Talvez você não perceba, mas existem detalhes seus que ficam guardados na minha memória.
+
+Pequenas expressões, palavras que costuma usar, seu jeito de reagir a determinadas coisas e até aquelas manias que talvez você considere bobas.
+
+Eu reparo.
+
+Não porque esteja procurando motivos para gostar de você, mas porque, quando alguém se torna importante, até os pequenos detalhes começam a ter significado.
+
+Gosto de descobrir coisas que ainda não sabia e de perceber outras que já conhecia de uma maneira diferente.
+
+E acho que essa é uma das partes mais bonitas de conhecer alguém: perceber que sempre existe algo novo para descobrir.
+
+Você é cheia de detalhes, Sophi.
+
+E eu ainda quero conhecer muitos deles.</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+
+      <article class="letter" id="carta-18">
+        <div class="letter-number">CARTA 18</div>
+        <h2>Espero que você saiba o quanto é especial</h2>
+        <div class="letter-body">Sophi,
+
+Espero que existam dias em que você acorde se sentindo tão especial quanto realmente é.
+
+Espero que receba elogios sinceros, que tenha motivos para rir até a barriga doer e que nunca precise diminuir sua própria luz para fazer alguém se sentir maior.
+
+Espero que reconheça sua gentileza, sua beleza, sua inteligência e todas aquelas qualidades que talvez passem despercebidas até por você mesma.
+
+E, quando tiver um dia difícil, espero que não esqueça nenhuma dessas coisas.
+
+Você não precisa ser extraordinária todos os dias.
+
+Não precisa estar bonita, feliz ou disposta o tempo inteiro.
+
+Pode simplesmente existir.
+
+E ainda assim continuará sendo alguém que admiro muito.
+
+Com carinho,
+Guilherme.</div>
+        <div class="letter-footer">Com carinho, Guilherme ♡</div>
+      </article>
+  <a class="back" href="#inicio">↑ Voltar ao começo</a>
+</main>
+<footer class="end">
+  <div class="heart">♡</div>
+  <strong>Com carinho, Guilherme.</strong>
+  Um livro pequeno perto de tudo que ainda poderia escrever.
+</footer>
 </body>
 </html>
